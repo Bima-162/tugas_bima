@@ -43,5 +43,6 @@ public class PemesananTiketWahana {
         System.out.println("Jumlah Tiket : " + jumlah);
         System.out.println("Total Bayar  : Rp" + total);
         System.out.println("Terima kasih sudah memesan!");
+        System.out.println("bima dongo");
     }
 }
